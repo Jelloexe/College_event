@@ -1,0 +1,48 @@
+/* External CSS */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #1a237e;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #4a148c;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.event-section {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+#event-title {
+    color: #0d47a1;
+}
+
+ul {
+    list-style-type: circle;
+    padding-left: 30px;
+    color: #bf360c;
+}
+
+li {
+    margin: 8px 0;
+}
